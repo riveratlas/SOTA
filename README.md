@@ -1,111 +1,59 @@
-# State-of-the-Art Machine Learning Models
+# State-of-the-Art AI & Machine Learning Models (River Atlas Hub)
 
-A curated collection of cutting-edge machine learning and deep learning models across various domains. This document serves as a comprehensive reference for researchers, practitioners, and students.
+[![Validate Catalog](https://github.com/riveratlas/SOTA/actions/workflows/validate.yml/badge.svg)](https://github.com/riveratlas/SOTA/actions/workflows/validate.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-10B981)](LICENSE)
 
-## Table of Contents
-- [Computer Vision](#computer-vision)
-- [Natural Language Processing](#natural-language-processing)
-- [Speech Recognition](#speech-recognition)
-- [Generative Models](#generative-models)
-- [Reinforcement Learning](#reinforcement-learning)
-- [Multimodal Models](#multimodal-models)
-- [Contributing](#contributing)
-- [License](#license)
+> **Central cross-domain hub of [River Atlas](https://github.com/riveratlas)** — linking six structured domain catalogs with verified primary papers, official codebases, machine-readable `catalog.json` datasets, and [`atlas-kit`](https://github.com/riveratlas/atlas-kit) validation tooling.
 
-## Computer Vision
-[![Computer Vision Repository](https://img.shields.io/badge/GitHub-Computer_Vision-181717?style=for-the-badge&logo=github)](https://github.com/riveratlas/Computer-Vision)
+[Organization](https://github.com/riveratlas) · [atlas-kit CLI](https://github.com/riveratlas/atlas-kit) · [Computer Vision](https://github.com/riveratlas/Computer-Vision) · [NLP](https://github.com/riveratlas/Natural-Language-Processing) · [Generative](https://github.com/riveratlas/Generative-Models) · [Multimodal](https://github.com/riveratlas/Multimodal-Models) · [RL](https://github.com/riveratlas/Reinforcement-Learning) · [Speech](https://github.com/riveratlas/Speech-Recognition)
 
-### Vision Transformers (ViT)
-- **Description**: Introduces pure transformer architecture for image recognition tasks, demonstrating that transformers can achieve excellent results on computer vision tasks without convolutional networks.
-- **Key Paper**: [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](https://arxiv.org/abs/2010.11929) (2020)
-- **Repository**: [google-research/vision_transformer](https://github.com/google-research/vision_transformer)
-- **Key Innovations**:
-  - Splits images into fixed-size patches
-  - Uses standard Transformer encoder
-  - Scales well with large datasets
+---
 
-### EfficientNet
-- **Description**: A family of image classification models that achieve state-of-the-art accuracy while being an order-of-magnitude smaller and faster.
-- **Key Paper**: [EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks](https://arxiv.org/abs/1905.11946) (2019)
-- **Repository**: [tensorflow/tpu/models/official/efficientnet](https://github.com/tensorflow/tpu/tree/master/models/official/efficientnet)
-- **Performance**: 84.4% top-1 accuracy on ImageNet
+## Domain Catalogs
 
-## Natural Language Processing
-[![NLP Repository](https://img.shields.io/badge/GitHub-Natural_Language_Processing-181717?style=for-the-badge&logo=github)](https://github.com/riveratlas/Natural-Language-Processing)
+| Domain | Repository | Highlighted Landmark Models | Machine-Readable Data |
+|---|---|---|---|
+| **Computer Vision** | [`riveratlas/Computer-Vision`](https://github.com/riveratlas/Computer-Vision) | ViT, EfficientNet, DETR, Mask R-CNN, SAM, MAE, MoCo | `catalog.json` |
+| **Natural Language Processing** | [`riveratlas/Natural-Language-Processing`](https://github.com/riveratlas/Natural-Language-Processing) | Transformer, BERT, RoBERTa, T5, BART, GPT-3, GPT-4, DPR, ColBERT, mT5, XLM-R | `catalog.json` |
+| **Generative Models** | [`riveratlas/Generative-Models`](https://github.com/riveratlas/Generative-Models) | StyleGAN, BigGAN, CycleGAN, VQ-VAE, NVAE, DDPM, Latent Diffusion, Imagen, WaveNet, LLaMA | `catalog.json` |
+| **Multimodal Models** | [`riveratlas/Multimodal-Models`](https://github.com/riveratlas/Multimodal-Models) | CLIP, ALBEF, AV-HuBERT, DALL-E 2, BLIP, Flamingo, CoCa | `catalog.json` |
+| **Reinforcement Learning** | [`riveratlas/Reinforcement-Learning`](https://github.com/riveratlas/Reinforcement-Learning) | DQN, Double/Dueling DQN, REINFORCE, PPO, A3C/A2C, SAC, MBPO, RND, MADDPG, HIRO, GAIL, MAML | `catalog.json` |
+| **Speech Recognition** | [`riveratlas/Speech-Recognition`](https://github.com/riveratlas/Speech-Recognition) | Conformer, wav2vec 2.0, Deep Speech 2, HuBERT, RNN-Transducer, Whisper | `catalog.json` |
 
-### BERT (Bidirectional Encoder Representations from Transformers)
-- **Description**: Introduces bidirectional training of Transformers for language understanding.
-- **Key Paper**: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805) (2018)
-- **Repository**: [google-research/bert](https://github.com/google-research/bert)
-- **Key Features**:
-  - Masked Language Modeling (MLM)
-  - Next Sentence Prediction (NSP)
-  - Pre-trained on large corpora
+---
 
-### GPT-4
-- **Description**: Latest in the GPT series, a large multimodal model accepting image and text inputs, exhibiting human-level performance on various professional and academic benchmarks.
-- **Key Paper**: [GPT-4 Technical Report](https://arxiv.org/abs/2303.08774) (2023)
-- **Availability**: [OpenAI API](https://openai.com/research/gpt-4)
-- **Capabilities**:
-  - 175B parameters
-  - Multimodal understanding
-  - Advanced reasoning capabilities
+## Cross-Domain Landmark Reference
 
-## Speech Recognition
-[![Speech Recognition Repository](https://img.shields.io/badge/GitHub-Speech_Recognition-181717?style=for-the-badge&logo=github)](https://github.com/riveratlas/Speech-Recognition)
+| Model | Domain | Year | Organization | Primary Paper | Official Code / Release |
+|---|---|---:|---|---|---|
+| **Transformer** | NLP | 2017 | Google Brain / Research | [arXiv:1706.03762](https://arxiv.org/abs/1706.03762) | [tensorflow/tensor2tensor](https://github.com/tensorflow/tensor2tensor) |
+| **PPO** | Reinforcement Learning | 2017 | OpenAI | [arXiv:1707.06347](https://arxiv.org/abs/1707.06347) | [openai/baselines](https://github.com/openai/baselines) |
+| **BERT** | NLP | 2018 | Google AI Language | [arXiv:1810.04805](https://arxiv.org/abs/1810.04805) | [google-research/bert](https://github.com/google-research/bert) |
+| **EfficientNet** | Computer Vision | 2019 | Google Research | [arXiv:1905.11946](https://arxiv.org/abs/1905.11946) | [tensorflow/tpu](https://github.com/tensorflow/tpu/tree/master/models/official/efficientnet) |
+| **Vision Transformer (ViT)** | Computer Vision | 2020 | Google Research | [arXiv:2010.11929](https://arxiv.org/abs/2010.11929) | [google-research/vision_transformer](https://github.com/google-research/vision_transformer) |
+| **CLIP** | Multimodal | 2021 | OpenAI | [arXiv:2103.00020](https://arxiv.org/abs/2103.00020) | [openai/CLIP](https://github.com/openai/CLIP) |
+| **Latent Diffusion (Stable Diffusion)** | Generative | 2021 | LMU Munich / Runway / Stability | [arXiv:2112.10752](https://arxiv.org/abs/2112.10752) | [CompVis/stable-diffusion](https://github.com/CompVis/stable-diffusion) |
+| **Whisper** | Speech Recognition | 2022 | OpenAI | [arXiv:2212.04356](https://arxiv.org/abs/2212.04356) | [openai/whisper](https://github.com/openai/whisper) |
+| **Segment Anything (SAM)** | Computer Vision | 2023 | Meta AI Research | [arXiv:2304.02643](https://arxiv.org/abs/2304.02643) | [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) |
+| **GPT-4** | NLP / Multimodal | 2023 | OpenAI | [arXiv:2303.08774](https://arxiv.org/abs/2303.08774) | — |
 
-### Whisper
-- **Description**: A general-purpose speech recognition model trained on 680,000 hours of multilingual and multitask supervised data.
-- **Key Paper**: [Robust Speech Recognition via Large-Scale Weak Supervision](https://cdn.openai.com/papers/whisper.pdf) (2022)
-- **Repository**: [openai/whisper](https://github.com/openai/whisper)
-- **Features**:
-  - Multilingual support
-  - Speech translation
-  - Speaker diarization
+---
 
-## Generative Models
-[![Generative Models Repository](https://img.shields.io/badge/GitHub-Generative_Models-181717?style=for-the-badge&logo=github)](https://github.com/riveratlas/Generative-Models)
+## Programmatic Access
 
-### Stable Diffusion
-- **Description**: A latent text-to-image diffusion model capable of generating photo-realistic images from text prompts.
-- **Key Paper**: [High-Resolution Image Synthesis with Latent Diffusion Models](https://arxiv.org/abs/2112.10752) (2021)
-- **Repository**: [CompVis/stable-diffusion](https://github.com/CompVis/stable-diffusion)
-- **Applications**:
-  - Text-to-image generation
-  - Image-to-image translation
-  - Inpainting and outpainting
+Every catalog in River Atlas ships with a validated [`catalog.json`](catalog.json) file compatible with [`riveratlas/atlas-kit`](https://github.com/riveratlas/atlas-kit):
 
-## Reinforcement Learning
-[![Reinforcement Learning Repository](https://img.shields.io/badge/GitHub-Reinforcement_Learning-181717?style=for-the-badge&logo=github)](https://github.com/riveratlas/Reinforcement-Learning)
+```bash
+pip install "git+https://github.com/riveratlas/atlas-kit.git"
+atlas-kit validate catalog.json
+atlas-kit query catalog.json --since 2020 --format markdown
+atlas-kit export catalog.json --format bibtex -o sota.bib
+```
 
-### AlphaFold 2
-- **Description**: A system that predicts a protein's 3D structure from its amino acid sequence with high accuracy.
-- **Key Paper**: [Highly accurate protein structure prediction with AlphaFold](https://www.nature.com/articles/s41586-021-03819-2) (2021)
-- **Repository**: [deepmind/alphafold](https://github.com/deepmind/alphafold)
-- **Impact**:
-  - Revolutionized structural biology
-  - Predicted structures for nearly all known proteins
+---
 
-## Multimodal Models
-[![Multimodal Models Repository](https://img.shields.io/badge/GitHub-Multimodal_Models-181717?style=for-the-badge&logo=github)](https://github.com/riveratlas/Multimodal-Models)
+## Contributing & License
 
-### CLIP (Contrastive Language-Image Pre-training)
-- **Description**: Learns visual concepts from natural language supervision.
-- **Key Paper**: [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020) (2021)
-- **Repository**: [openai/CLIP](https://github.com/openai/CLIP)
-- **Applications**:
-  - Zero-shot image classification
-  - Text-to-image retrieval
-  - Image generation guidance
+Contributions follow the organization-wide [Contributing Guidelines](https://github.com/riveratlas/.github/blob/main/CONTRIBUTING.md). All paper links and claims must come directly from primary publications or official repositories.
 
-## Contributing
-Contributions are welcome! Please ensure that any model you add:
-1. Represents state-of-the-art in its domain
-2. Includes all necessary references and links
-3. Has been peer-reviewed or widely adopted in the community
-
-## License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Last Updated
-July 2024
+Licensed under the [MIT License](LICENSE).

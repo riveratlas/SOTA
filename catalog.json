@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "domain": "sota",
+  "title": "River Atlas — Cross-Domain SOTA AI/ML Index",
+  "description": "Central index of foundational and state-of-the-art AI/ML architectures across vision, NLP, speech, generative, multimodal, and reinforcement learning.",
+  "repository": "https://github.com/riveratlas/SOTA",
+  "models": [
+    {
+      "id": "transformer",
+      "name": "Transformer",
+      "domain": "natural-language-processing",
+      "category": "Sequence Transduction",
+      "year": 2017,
+      "organization": "Google Brain & Google Research",
+      "paper_title": "Attention Is All You Need",
+      "paper_url": "https://arxiv.org/abs/1706.03762",
+      "code_url": "https://github.com/tensorflow/tensor2tensor",
+      "summary": "Replaces recurrence and convolution with multi-head self-attention for parallelizable sequence modeling.",
+      "key_innovations": [
+        "Scaled dot-product and multi-head self-attention",
+        "Positional encodings enabling non-recurrent sequence processing"
+      ],
+      "tags": ["transformer", "attention", "nlp", "foundation"]
+    },
+    {
+      "id": "ppo",
+      "name": "Proximal Policy Optimization (PPO)",
+      "domain": "reinforcement-learning",
+      "category": "Policy Gradient Methods",
+      "year": 2017,
+      "organization": "OpenAI",
+      "paper_title": "Proximal Policy Optimization Algorithms",
+      "paper_url": "https://arxiv.org/abs/1707.06347",
+      "code_url": "https://github.com/openai/baselines",
+      "summary": "First-order policy gradient method using a clipped surrogate objective for stable, sample-efficient policy updates.",
+      "key_innovations": [
+        "Clipped probability ratio objective preventing destructive policy updates",
+        "Multiple epochs of minibatch SGD per rollout"
+      ],
+      "tags": ["rl", "policy-gradient", "control"]
+    },
+    {
+      "id": "bert",
+      "name": "BERT",
+      "domain": "natural-language-processing",
+      "category": "Encoder Language Models",
+      "year": 2018,
+      "organization": "Google AI Language",
+      "paper_title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "paper_url": "https://arxiv.org/abs/1810.04805",
+      "code_url": "https://github.com/google-research/bert",
+      "summary": "Deep bidirectional Transformer encoder pretrained via masked language modeling and next-sentence prediction.",
+      "key_innovations": [
+        "Masked Language Modeling (MLM) for bidirectional context",
+        "Transfer learning across diverse downstream NLP tasks"
+      ],
+      "tags": ["transformer", "nlp", "encoder"]
+    },
+    {
+      "id": "efficientnet",
+      "name": "EfficientNet",
+      "domain": "computer-vision",
+      "category": "Image Classification",
+      "year": 2019,
+      "organization": "Google Research",
+      "paper_title": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+      "paper_url": "https://arxiv.org/abs/1905.11946",
+      "code_url": "https://github.com/tensorflow/tpu/tree/master/models/official/efficientnet",
+      "summary": "ConvNet family scaled uniformly across depth, width, and resolution via a compound scaling coefficient.",
+      "key_innovations": [
+        "Compound scaling across network depth, width, and input resolution",
+        "High accuracy-to-FLOPs efficiency on ImageNet"
+      ],
+      "tags": ["cnn", "vision", "classification", "efficiency"]
+    },
+    {
+      "id": "vision-transformer",
+      "name": "Vision Transformer (ViT)",
+      "domain": "computer-vision",
+      "category": "Image Classification",
+      "year": 2020,
+      "organization": "Google Research",
+      "paper_title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+      "paper_url": "https://arxiv.org/abs/2010.11929",
+      "code_url": "https://github.com/google-research/vision_transformer",
+      "summary": "Applies a pure Transformer encoder directly to sequences of fixed-size image patches for image classification.",
+      "key_innovations": [
+        "Linear patch embeddings fed to a standard Transformer encoder",
+        "Strong scaling behavior under large-scale pretraining"
+      ],
+      "tags": ["transformer", "vision", "classification"]
+    },
+    {
+      "id": "clip",
+      "name": "CLIP",
+      "domain": "multimodal-models",
+      "category": "Vision-Language Pretraining",
+      "year": 2021,
+      "organization": "OpenAI",
+      "paper_title": "Learning Transferable Visual Models From Natural Language Supervision",
+      "paper_url": "https://arxiv.org/abs/2103.00020",
+      "code_url": "https://github.com/openai/CLIP",
+      "summary": "Jointly trains image and text encoders via contrastive learning on image-text pairs for zero-shot visual transfer.",
+      "key_innovations": [
+        "Large-scale contrastive language-image pretraining",
+        "Strong zero-shot classification and cross-modal retrieval"
+      ],
+      "tags": ["multimodal", "contrastive", "vision-language", "zero-shot"]
+    },
+    {
+      "id": "latent-diffusion",
+      "name": "Latent Diffusion Models (Stable Diffusion)",
+      "domain": "generative-models",
+      "category": "Diffusion Models",
+      "year": 2021,
+      "organization": "LMU Munich & Runway",
+      "paper_title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+      "paper_url": "https://arxiv.org/abs/2112.10752",
+      "code_url": "https://github.com/CompVis/stable-diffusion",
+      "summary": "Performs denoising diffusion in the compressed latent space of a pretrained autoencoder with cross-attention conditioning.",
+      "key_innovations": [
+        "Diffusion in perceptual latent space for compute efficiency",
+        "Cross-attention conditioning for text-to-image synthesis"
+      ],
+      "tags": ["diffusion", "generative", "text-to-image"]
+    },
+    {
+      "id": "whisper",
+      "name": "Whisper",
+      "domain": "speech-recognition",
+      "category": "Multilingual Speech Recognition",
+      "year": 2022,
+      "organization": "OpenAI",
+      "paper_title": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "paper_url": "https://arxiv.org/abs/2212.04356",
+      "code_url": "https://github.com/openai/whisper",
+      "summary": "Encoder-decoder Transformer trained on 680,000 hours of weakly supervised multilingual speech data for ASR, translation, and language identification.",
+      "key_innovations": [
+        "Large-scale weakly supervised multitask speech pretraining",
+        "Strong zero-shot robustness across domains and accents"
+      ],
+      "tags": ["asr", "speech", "multilingual", "transformer"]
+    },
+    {
+      "id": "segment-anything",
+      "name": "Segment Anything Model (SAM)",
+      "domain": "computer-vision",
+      "category": "Segmentation",
+      "year": 2023,
+      "organization": "Meta AI Research",
+      "paper_title": "Segment Anything",
+      "paper_url": "https://arxiv.org/abs/2304.02643",
+      "code_url": "https://github.com/facebookresearch/segment-anything",
+      "summary": "Promptable foundation model for image segmentation trained on the SA-1B dataset of over one billion masks.",
+      "key_innovations": [
+        "Promptable segmentation with point, box, and mask inputs",
+        "Data engine producing the SA-1B benchmark dataset"
+      ],
+      "tags": ["vision", "segmentation", "foundation"]
+    },
+    {
+      "id": "gpt-4",
+      "name": "GPT-4",
+      "domain": "natural-language-processing",
+      "category": "Large Language Models",
+      "year": 2023,
+      "organization": "OpenAI",
+      "paper_title": "GPT-4 Technical Report",
+      "paper_url": "https://arxiv.org/abs/2303.08774",
+      "code_url": null,
+      "summary": "Large-scale multimodal language model accepting image and text inputs and producing text outputs, demonstrating strong performance across academic and professional benchmarks.",
+      "key_innovations": [
+        "Predictable scaling of performance from smaller training runs",
+        "Multimodal text-and-image reasoning and post-training alignment"
+      ],
+      "tags": ["llm", "nlp", "multimodal"]
+    }
+  ]
+}
