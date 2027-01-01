@@ -1,0 +1,436 @@
+{
+  "source": "https://export.arxiv.org/api/query",
+  "domains": {
+    "cs.CV": [
+      {
+        "arxiv_id": "2612.51199",
+        "title": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
+        "authors": [
+          "Gyeongrak Choe",
+          "Yeonsoo Park",
+          "Jeonghwa Heo",
+          "Jonguk Cheon",
+          "H. Jin Kim"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.CV",
+        "domain_label": "Computer Vision",
+        "url": "https://arxiv.org/abs/2612.51199"
+      },
+      {
+        "arxiv_id": "2612.51197",
+        "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+        "authors": [
+          "Jiahua Dong",
+          "Shuai Tang",
+          "Yu-Xiong Wang"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.CV",
+        "domain_label": "Computer Vision",
+        "url": "https://arxiv.org/abs/2612.51197"
+      },
+      {
+        "arxiv_id": "2612.51179",
+        "title": "Clio: Long Video Generation with Memory Caching",
+        "authors": [
+          "Arshia Izadyari",
+          "Alireza Mirrokni",
+          "Sadegh Mohammadian",
+          "Ali Najar",
+          "Ali Behrouz"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.CV",
+        "domain_label": "Computer Vision",
+        "url": "https://arxiv.org/abs/2612.51179"
+      },
+      {
+        "arxiv_id": "2612.51173",
+        "title": "Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)",
+        "authors": [
+          "Zibing Wang",
+          "Mojtaba Safari",
+          "Shansong Wang",
+          "Mingzhe Hu",
+          "Xiaofeng Yang"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.CV",
+        "domain_label": "Computer Vision",
+        "url": "https://arxiv.org/abs/2612.51173"
+      },
+      {
+        "arxiv_id": "2612.51139",
+        "title": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
+        "authors": [
+          "Jiahao Ge",
+          "Hanyou Zheng",
+          "Runsong Zhu",
+          "Hao Xu",
+          "Chi-Wing Fu"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.CV",
+        "domain_label": "Computer Vision",
+        "url": "https://arxiv.org/abs/2612.51139"
+      }
+    ],
+    "cs.CL": [
+      {
+        "arxiv_id": "2612.51184",
+        "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+        "authors": [
+          "Samarth Raina",
+          "Vidhi Bhutani",
+          "Raj Milind Taware",
+          "Kartik Garg",
+          "Amit Dhanda"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.CL",
+        "domain_label": "Natural Language Processing",
+        "url": "https://arxiv.org/abs/2612.51184"
+      },
+      {
+        "arxiv_id": "2612.51117",
+        "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+        "authors": [
+          "Zixiang Xu",
+          "Yuyang Peng",
+          "Chenxiao Yu",
+          "Jiate Li",
+          "Yue Zhao"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.CL",
+        "domain_label": "Natural Language Processing",
+        "url": "https://arxiv.org/abs/2612.51117"
+      },
+      {
+        "arxiv_id": "2612.51113",
+        "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+        "authors": [
+          "Ziyang Xu",
+          "Haitian Zhong",
+          "Hao Zhou",
+          "Hao Qin",
+          "Chenhan Jin"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.CL",
+        "domain_label": "Natural Language Processing",
+        "url": "https://arxiv.org/abs/2612.51113"
+      },
+      {
+        "arxiv_id": "2612.51096",
+        "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+        "authors": [
+          "Shivesh Rane"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.CL",
+        "domain_label": "Natural Language Processing",
+        "url": "https://arxiv.org/abs/2612.51096"
+      },
+      {
+        "arxiv_id": "2612.51095",
+        "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+        "authors": [
+          "Qingxiang Zhu",
+          "Junjie Lu",
+          "Chuheng Zhang",
+          "Yaowei Zheng",
+          "Chonghan Liu"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.CL",
+        "domain_label": "Natural Language Processing",
+        "url": "https://arxiv.org/abs/2612.51095"
+      }
+    ],
+    "cs.LG": [
+      {
+        "arxiv_id": "2612.51164",
+        "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+        "authors": [
+          "Dhruv V. Patel",
+          "Jonghyun Lee",
+          "Matthew W. Farthing",
+          "Peter K. Kitanidis",
+          "Eric F. Darve"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.LG",
+        "domain_label": "Machine Learning & Generative",
+        "url": "https://arxiv.org/abs/2612.51164"
+      },
+      {
+        "arxiv_id": "2612.51148",
+        "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+        "authors": [
+          "Shouvik Sur",
+          "Sayan Mitra",
+          "Chandan Setty"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.LG",
+        "domain_label": "Machine Learning & Generative",
+        "url": "https://arxiv.org/abs/2612.51148"
+      },
+      {
+        "arxiv_id": "2612.51130",
+        "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+        "authors": [
+          "Oliver Zahn"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.LG",
+        "domain_label": "Machine Learning & Generative",
+        "url": "https://arxiv.org/abs/2612.51130"
+      },
+      {
+        "arxiv_id": "2612.51122",
+        "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+        "authors": [
+          "Ciem Cornelissen",
+          "Sam Leroux",
+          "Pieter Simoens"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.LG",
+        "domain_label": "Machine Learning & Generative",
+        "url": "https://arxiv.org/abs/2612.51122"
+      },
+      {
+        "arxiv_id": "2612.51117",
+        "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+        "authors": [
+          "Zixiang Xu",
+          "Yuyang Peng",
+          "Chenxiao Yu",
+          "Jiate Li",
+          "Yue Zhao"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.LG",
+        "domain_label": "Machine Learning & Generative",
+        "url": "https://arxiv.org/abs/2612.51117"
+      }
+    ],
+    "cs.AI": [
+      {
+        "arxiv_id": "2612.51184",
+        "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+        "authors": [
+          "Samarth Raina",
+          "Vidhi Bhutani",
+          "Raj Milind Taware",
+          "Kartik Garg",
+          "Amit Dhanda"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.AI",
+        "domain_label": "Multimodal & General AI",
+        "url": "https://arxiv.org/abs/2612.51184"
+      },
+      {
+        "arxiv_id": "2612.51130",
+        "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+        "authors": [
+          "Oliver Zahn"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.AI",
+        "domain_label": "Multimodal & General AI",
+        "url": "https://arxiv.org/abs/2612.51130"
+      },
+      {
+        "arxiv_id": "2612.51122",
+        "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+        "authors": [
+          "Ciem Cornelissen",
+          "Sam Leroux",
+          "Pieter Simoens"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.AI",
+        "domain_label": "Multimodal & General AI",
+        "url": "https://arxiv.org/abs/2612.51122"
+      },
+      {
+        "arxiv_id": "2612.51117",
+        "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+        "authors": [
+          "Zixiang Xu",
+          "Yuyang Peng",
+          "Chenxiao Yu",
+          "Jiate Li",
+          "Yue Zhao"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.AI",
+        "domain_label": "Multimodal & General AI",
+        "url": "https://arxiv.org/abs/2612.51117"
+      },
+      {
+        "arxiv_id": "2612.51114",
+        "title": "Modeling Longitudinal Patient States with an EHR World Model",
+        "authors": [
+          "Zikun Wan",
+          "Pengcheng Qiu",
+          "Jiaen You",
+          "Hanyong Sun",
+          "Yanfeng Wang"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.AI",
+        "domain_label": "Multimodal & General AI",
+        "url": "https://arxiv.org/abs/2612.51114"
+      }
+    ],
+    "cs.RO": [
+      {
+        "arxiv_id": "2612.51192",
+        "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+        "authors": [
+          "Junyu Zhang",
+          "Mingtong Zhang",
+          "Runpei Dong",
+          "Xialin He",
+          "Edison Zhu"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.RO",
+        "domain_label": "Reinforcement Learning & Robotics",
+        "url": "https://arxiv.org/abs/2612.51192"
+      },
+      {
+        "arxiv_id": "2612.51172",
+        "title": "Cross-solver multibody modelling and verification with language-model agents",
+        "authors": [
+          "Zhilu Qi",
+          "Zhiwen Xiao",
+          "Gexue Ren"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.RO",
+        "domain_label": "Reinforcement Learning & Robotics",
+        "url": "https://arxiv.org/abs/2612.51172"
+      },
+      {
+        "arxiv_id": "2612.51133",
+        "title": "Derived rigid bodies in global-coordinate multibody DAEs: hybrid relative-coordinate embedding and single-sweep analytical RNEA linearization",
+        "authors": [
+          "Zhiwen Xiao",
+          "Zhilu Qi",
+          "Jiayi Zhou",
+          "Gexue Ren"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.RO",
+        "domain_label": "Reinforcement Learning & Robotics",
+        "url": "https://arxiv.org/abs/2612.51133"
+      },
+      {
+        "arxiv_id": "2612.51123",
+        "title": "I-Init: IMU-Only Initialization for Learning Inertial Odometry",
+        "authors": [
+          "Weison Huang",
+          "Xiang Fei",
+          "Junyi Geng",
+          "Wenshan Wang",
+          "Sebastian Scherer"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.RO",
+        "domain_label": "Reinforcement Learning & Robotics",
+        "url": "https://arxiv.org/abs/2612.51123"
+      },
+      {
+        "arxiv_id": "2612.51119",
+        "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+        "authors": [
+          "Zengyi Wo",
+          "Yukang Cao",
+          "Shiyu Zhang",
+          "Zeyu Lou",
+          "Chengjing Yuan"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.RO",
+        "domain_label": "Reinforcement Learning & Robotics",
+        "url": "https://arxiv.org/abs/2612.51119"
+      }
+    ],
+    "cs.SD": [
+      {
+        "arxiv_id": "2612.50915",
+        "title": "Bridging Sparse Arrays: Variable-Array Reconstruction for Latent Acoustic Mapping",
+        "authors": [
+          "Philipp J. Schmidt",
+          "Juan Azcarreta",
+          "Sohyun Im",
+          "Adrian Stępień",
+          "Çağdaş Bilen"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.SD",
+        "domain_label": "Speech & Audio",
+        "url": "https://arxiv.org/abs/2612.50915"
+      },
+      {
+        "arxiv_id": "2612.50604",
+        "title": "From Signals to Evidence: Interpretable Underwater Acoustic Target Sensing with Large Language Model - Part III: Cooperative Sensing via Semantic Fusion",
+        "authors": [
+          "Xiling Yao",
+          "Zhiyuan Li",
+          "Yuge Zhang",
+          "Jie Chen",
+          "Zhengqiao Zhao"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.SD",
+        "domain_label": "Speech & Audio",
+        "url": "https://arxiv.org/abs/2612.50604"
+      },
+      {
+        "arxiv_id": "2612.50528",
+        "title": "Inter-Frame RVQ Search with a Calibrated Spectral Proxy for Neural Audio Codecs",
+        "authors": [
+          "Haoran He"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.SD",
+        "domain_label": "Speech & Audio",
+        "url": "https://arxiv.org/abs/2612.50528"
+      },
+      {
+        "arxiv_id": "2612.50110",
+        "title": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery",
+        "authors": [
+          "Yewei Zhou",
+          "Xinru Wang",
+          "Yihua Teng",
+          "Xudong Xie",
+          "Linpeng Chen"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.SD",
+        "domain_label": "Speech & Audio",
+        "url": "https://arxiv.org/abs/2612.50110"
+      },
+      {
+        "arxiv_id": "2612.49881",
+        "title": "Who Gets to Interrupt? A Measured-Latency Diagnostic Study of Simulated Audio-Visual Manipulation",
+        "authors": [
+          "Shengzhe Fan"
+        ],
+        "published": "2026-12-31",
+        "category": "cs.SD",
+        "domain_label": "Speech & Audio",
+        "url": "https://arxiv.org/abs/2612.49881"
+      }
+    ]
+  }
+}

@@ -1,9 +1,10 @@
 # State-of-the-Art AI & Machine Learning Models (River Atlas Hub)
 
 [![Validate Catalog](https://github.com/riveratlas/SOTA/actions/workflows/validate.yml/badge.svg)](https://github.com/riveratlas/SOTA/actions/workflows/validate.yml)
+[![arXiv Research Radar](https://github.com/riveratlas/SOTA/actions/workflows/arxiv-radar.yml/badge.svg)](https://github.com/riveratlas/SOTA/actions/workflows/arxiv-radar.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10B981)](LICENSE)
 
-> **Central cross-domain hub of [River Atlas](https://github.com/riveratlas)** — linking six structured domain catalogs with verified primary papers, official codebases, machine-readable `catalog.json` datasets, and [`atlas-kit`](https://github.com/riveratlas/atlas-kit) validation tooling.
+> **Central cross-domain hub of [River Atlas](https://github.com/riveratlas)** — linking six structured domain catalogs with verified primary papers, official codebases, an automated daily [**arXiv Research Radar (`RADAR.md`)**](RADAR.md), machine-readable `catalog.json` datasets, and [`atlas-kit`](https://github.com/riveratlas/atlas-kit) validation tooling.
 
 [Organization](https://github.com/riveratlas) · [atlas-kit CLI](https://github.com/riveratlas/atlas-kit) · [Computer Vision](https://github.com/riveratlas/Computer-Vision) · [NLP](https://github.com/riveratlas/Natural-Language-Processing) · [Generative](https://github.com/riveratlas/Generative-Models) · [Multimodal](https://github.com/riveratlas/Multimodal-Models) · [RL](https://github.com/riveratlas/Reinforcement-Learning) · [Speech](https://github.com/riveratlas/Speech-Recognition)
 

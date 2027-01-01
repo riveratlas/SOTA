@@ -1,0 +1,61 @@
+name: Automated arXiv Research Radar
+
+on:
+  schedule:
+    # Runs daily at 05:17 UTC (commits only when arXiv publishes new papers)
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: riveratlas-arxiv-radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pytest and atlas-kit
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest "git+https://github.com/riveratlas/atlas-kit.git"
+
+      - name: Run offline unit tests & catalog validation
+        run: |
+          pytest -v tests/test_arxiv_radar.py
+          atlas-kit validate catalog.json
+
+      - name: Sync latest arXiv preprints across all 6 River Atlas domains
+        run: python scripts/arxiv_radar.py
+
+      - name: Commit genuine new arXiv paper updates only
+        env:
+          GIT_AUTHOR_NAME: ${{ vars.GIT_AUTHOR_NAME }}
+          GIT_AUTHOR_EMAIL: ${{ vars.GIT_AUTHOR_EMAIL }}
+        run: |
+          git add data/arxiv_radar.json RADAR.md
+          if git diff --staged --quiet; then
+            echo "No new arXiv preprints detected since last sync. Skipping commit."
+            exit 0
+          fi
+
+          NAME="${GIT_AUTHOR_NAME:-github-actions[bot]}"
+          EMAIL="${GIT_AUTHOR_EMAIL:-41898282+github-actions[bot]@users.noreply.github.com}"
+          git config user.name "$NAME"
+          git config user.email "$EMAIL"
+
+          TODAY=$(date -u +"%Y-%m-%d")
+          git commit -m "data(radar): sync latest arXiv AI/ML preprints (${TODAY})"
+          git push origin main
